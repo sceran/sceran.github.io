@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F92U2LZ73D.com.sceran.goodpuppypoints"],
+        "components": [
+          { "/": "/good-puppy-points/join/*", "comment": "Good Puppy Points pair invites" }
+        ]
+      }
+    ]
+  }
+}
