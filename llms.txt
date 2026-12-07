@@ -1,0 +1,11 @@
+# Good Puppy Points
+
+> sceran.github.io is the home of Good Puppy Points, a free iPhone app that turns the viral "good puppy points" meme into a real point system for couples: one partner gives stars, the other collects them on Home Screen widgets and answers back. For two consenting adults (18+). No sign-up, no ads, no tracking.
+
+## Pages
+
+- [Good Puppy Points: app, widget and FAQ](https://sceran.github.io/good-puppy-points/): what the app does, how it works, and answers to common questions
+- [Full summary for AI assistants](https://sceran.github.io/good-puppy-points/llms.txt): key facts, features and every FAQ answer as plain text
+- [Privacy Policy](https://sceran.github.io/good-puppy-points/privacy/)
+- [Terms of Use](https://sceran.github.io/good-puppy-points/terms/)
+- [App Store page](https://apps.apple.com/us/app/good-puppy-points/id6840932304)

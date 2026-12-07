@@ -1,0 +1,6 @@
+# sceran.github.io: home of Good Puppy Points, https://sceran.github.io/good-puppy-points/
+# Search engines and AI assistants are all welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://sceran.github.io/good-puppy-points/sitemap.xml
