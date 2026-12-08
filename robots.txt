@@ -1,37 +1,4 @@
-# sceran.github.io: home of Good Puppy Points, https://sceran.github.io/good-puppy-points/
-# Search engines and AI assistants are all welcome. The named groups below
-# change nothing for these crawlers (the last group already allows everyone);
-# they just say it out loud.
-
-# Search engines
-User-agent: Googlebot
-User-agent: Bingbot
-User-agent: Applebot
-User-agent: DuckDuckBot
-User-agent: YandexBot
-User-agent: Baiduspider
-Allow: /
-
-# AI assistants: training, search and live answers
-User-agent: Google-Extended
-User-agent: Applebot-Extended
-User-agent: GPTBot
-User-agent: OAI-SearchBot
-User-agent: ChatGPT-User
-User-agent: ClaudeBot
-User-agent: Claude-SearchBot
-User-agent: Claude-User
-User-agent: PerplexityBot
-User-agent: Perplexity-User
-User-agent: meta-externalagent
-User-agent: Amazonbot
-User-agent: DuckAssistBot
-User-agent: MistralAI-User
-User-agent: CCBot
-Allow: /
-
-# Everyone else
+# sceran.github.io now redirects to https://goodpuppypoints.com/
+# (Good Puppy Points). Every crawler is welcome; the sitemap lives there.
 User-agent: *
 Allow: /
-
-Sitemap: https://sceran.github.io/good-puppy-points/sitemap.xml

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Not found</title>
+<script>
+(function () {
+  // Anything that used to live under /good-puppy-points/ now lives at goodpuppypoints.com.
+  var m = location.pathname.match(/^\/good-puppy-points(\/.*)?$/);
+  if (m) location.replace("https://goodpuppypoints.com" + (m[1] || "/") + location.search + location.hash);
+})();
+</script>
+</head>
+<body>
+<p>Not found. Looking for <a href="https://goodpuppypoints.com/">Good Puppy Points</a>?</p>
+</body>
+</html>
